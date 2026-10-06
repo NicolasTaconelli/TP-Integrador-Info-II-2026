@@ -4,7 +4,9 @@ MEMORIA DESCRIPTIVA
 Controlar la velocidad y el sentido de giro de un motor mediante la lectura de un potenciómetro y una entrada de dirección.
 
 El sistema compara la lectura con una variable de ajuste y corrige el valor de PWM según sea necesario, además actualiza el sentido de giro de acuerdo con dir_giro.
-<img width="1755" height="1241" alt="Maquina de estado Taconelli Nicolas_page-0001" src="https://github.com/user-attachments/assets/1eb4e832-1eec-4294-998b-12a597ccca78" />
+
+<img width="492" height="362" alt="Diagrama sin título drawio (3)" src="https://github.com/user-attachments/assets/f51e5ed0-022e-41c4-bbd4-a8cade69ac0d" />
+
 2. Descripción de funcionamiento
 * El sistema inicia e inicializa sus variables.
 * Luego lee los valores de lectura_pot y dir_giro:
