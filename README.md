@@ -25,3 +25,6 @@ El sistema compara la lectura con una variable de ajuste y corrige el valor de P
 
 Si lectura_pot = ajuste, el sistema mantiene el valor actual de PWM y únicamente actualiza control_giro según dir_giro.
 El sistema trabaja en lazo cerrado y retorna continuamente al estado de lectura del potenciómetro.
+
+
+Dejo Link del video: https://youtu.be/FHjiI0c0DqY
