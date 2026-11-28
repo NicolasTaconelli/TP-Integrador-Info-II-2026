@@ -1,0 +1,33 @@
+#include "mylib.c"
+
+estados_t f_lectura_pot_y_dir(motor_t *m) {
+    m->lectura_pot = driver_leer_pot();
+    m->dir_giro = driver_leer_direccion();
+    
+    return ajuste_direccion;
+}
+
+estados_t f_ajuste_direccion(motor_t *m) {
+    if (m->dir_giro == true) {
+        m->control_giro = true;  // Horario
+    } else {
+        m->control_giro = false; // Antihorario
+    }
+    
+    return ajuste_velocidad;
+}
+
+estados_t f_ajuste_velocidad(motor_t *m) {
+    m->ajuste = m->lectura_pot;
+    
+    return aplica_cambios;
+}
+
+estados_t f_aplica_cambios(motor_t *m) {
+    m->pwm = m->ajuste;
+    
+    driver_aplicar_pwm(m->pwm);
+    driver_aplicar_giro(m->control_giro);
+    
+    return lectura_pot_y_dir; 
+}
